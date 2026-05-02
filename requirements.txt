@@ -1,0 +1,10 @@
+# Lip reading project (macOS Apple Silicon)
+tensorflow-macos>=2.13
+tensorflow-metal>=1.0
+opencv-python
+numpy>=1.23,<2.0
+matplotlib>=3.7
+matplotlib-inline>=0.1.7
+imageio
+gdown
+ipykernel
